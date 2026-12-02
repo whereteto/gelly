@@ -1,0 +1,11 @@
+{
+  "hud_controls": "A/D: Mover | Espacio: Saltar | Clic: Agarrar y lanzar",
+  "level_completed": "Nivel Completado! (Presiona R)",
+  "lan_host_opened": "Servidor LAN abierto (Esperando jugadores...)",
+  "lan_searching": "Buscando partida LAN en la red...",
+  "lan_player_joined": "Un jugador se unio a la partida!",
+  "lan_connected": "Conectado al servidor LAN!",
+  "lan_player_left": "El jugador salio de la partida.",
+  "ping_you": "Tu Ping",
+  "ping_friend": "Amigo"
+}
