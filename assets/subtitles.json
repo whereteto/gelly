@@ -1,19 +1,19 @@
 {
   "intro_1": {
-    "speaker": "Gelly",
-    "text": "Se siente un poco pegajoso por aqui...",
+    "speaker": "texr",
+    "text": "text",
     "duration": 3.0,
     "color": "LimeGreen"
   },
   "sfx_jelly": {
-    "speaker": "",
-    "text": "[Rebote gelatinoso]",
+    "speaker": "text",
+    "text": "text",
     "duration": 1.2,
     "color": "HotPink"
   },
   "song_line_1": {
-    "speaker": "Musica",
-    "text": "Saltando entre bloques sin parar...",
+    "speaker": "text",
+    "text": "texr",
     "duration": 4.0,
     "color": "Cyan"
   }
